@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sultifex</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game" id="game">
+    <header class="topbar">
+      <div class="brand">
+        <div class="sigil">S</div>
+        <span>SULTIFEX</span>
+      </div>
+      <nav class="top-actions">
+        <button class="top-btn" id="playBtn"><span class="play-icon">▶</span> Play</button>
+        <button class="top-btn" id="inventoryBtn">Inventory</button>
+        <a class="top-btn github-link" href="https://github.com/pranayjain28453-cyber/sultifex" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <section class="stage" id="stage">
+      <div class="sky-glow"></div>
+      <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+      <div class="sun"></div>
+      <div class="mountains back"></div><div class="mountains mid"></div>
+      <div class="walls">
+        <div class="tower tower-left"><i></i><b></b></div>
+        <div class="battlement"></div>
+        <div class="tower tower-right"><i></i><b></b></div>
+      </div>
+      <div class="house house-left"><div class="roof"></div><div class="chimney"></div><div class="door"></div></div>
+      <div class="house house-right"><div class="roof"></div><div class="door"></div></div>
+      <div class="market"><div class="awning"></div><div class="stall-items">● ◉ ●</div></div>
+      <div class="ground"></div>
+      <div class="player" id="player">
+        <div class="cape"></div><div class="head"><i></i></div><div class="torso"></div>
+        <div class="leg left"></div><div class="leg right"></div><div class="sword"></div>
+      </div>
+      <div class="enemy" id="enemy"><div class="enemy-head"></div><div class="enemy-body"></div></div>
+
+      <div class="quest" id="quest">
+        <small>ACTIVE QUEST</small>
+        <strong id="questTitle">Defend the Outer Gate</strong>
+        <div class="progress"><span id="progressBar"></span></div>
+        <em id="questCount">0 / 3 guards defeated</em>
+      </div>
+
+      <div class="toast" id="toast">Press <kbd>E</kbd> near a villager to talk</div>
+
+      <aside class="inventory-panel" id="inventory">
+        <h2>Inventory</h2>
+        <div class="item-row"><span class="item-icon sword-icon">†</span><div><strong>Iron Sword</strong><small>Damage 12</small></div></div>
+        <div class="item-row"><span class="item-icon shield-icon">◆</span><div><strong>Town Shield</strong><small>Block 8</small></div></div>
+        <div class="item-row"><span class="item-icon potion-icon">●</span><div><strong>Healing Potion</strong><small>× 3</small></div></div>
+      </aside>
+
+      <div class="game-status" id="gameStatus"></div>
+    </section>
+
+    <footer class="controls">
+      <button class="action" data-action="talk"><b>T</b><span>Talk</span></button>
+      <button class="action" data-action="strike"><b>J</b><span>Strike</span></button>
+      <button class="action" data-action="jump"><b>K</b><span>Jump</span></button>
+      <button class="action" data-action="dash"><b>L</b><span>Dash</span></button>
+      <button class="action" data-action="block"><b>H</b><span>Block</span></button>
+      <button class="action" data-action="spin"><b>O</b><span>Spin</span></button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
